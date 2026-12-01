@@ -46,7 +46,7 @@ A corporate travel team deals with the same five problems every week: bookings t
 20. [Download Model, Scaler and Features](#20-download-model-scaler-and-features)
 21. [Key Findings and Insights](#21-key-findings-and-insights)
 22. [Recommendations](#22-recommendations)
-23. [Business Impact](#-23business-impact)
+23. [Business Impact](#23-business-impact)
 24. [Conclusion](#24-conclusion)
 
 ---
