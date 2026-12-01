@@ -1,6 +1,6 @@
-# Horizon Global Travel Management: Predictive Decision Support System
+# Horizon Global Travel Management Predictive Decision Support System
 
-### Travel Management Operations Prediction System
+### Travel Management Business Operations 
 **A Predictive Analytics Engine for Real Time Optimization of Booking Patterns, Estimation of Travel Costs, and Compliance with Policies**
 
 <p align="left">
@@ -46,7 +46,7 @@ A corporate travel team deals with the same five problems every week: bookings t
 20. [Download Model, Scaler and Features](#20-download-model-scaler-and-features)
 21. [Key Findings and Insights](#21-key-findings-and-insights)
 22. [Recommendations](#22-recommendations)
-23. [Impact](#-23impact)
+23. [Business Impact](#-23business-impact)
 24. [Conclusion](#24-conclusion)
 
 ---
@@ -4857,7 +4857,7 @@ except Exception as error:      # show any problem on the page instead of a blan
 
 ---
 
-## 23. Impact
+## 23. Business Impact
 
 These results show where the models can help, but they do **not** prove realised savings or better service. Every figure below comes from held-out test data. Real impact has to be confirmed in a monitored pilot.
 
